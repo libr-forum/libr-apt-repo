@@ -22,17 +22,20 @@ if ! command -v curl &> /dev/null; then
     exit 1
 fi
 
-# Download and install GPG key
+# Download and install GPG key (properly dearmored)
 echo "📋 Adding GPG key..."
-sudo curl -fsSL "$REPO_URL/pubkey.gpg" -o "$KEYRING_PATH"
+curl -fsSL "$REPO_URL/pubkey.gpg" | sudo gpg --dearmor -o "$KEYRING_PATH"
 
 if [[ ! -f "$KEYRING_PATH" ]]; then
     echo "❌ Failed to download GPG key"
     exit 1
 fi
 
+# Set proper permissions on keyring
+sudo chmod 644 "$KEYRING_PATH"
+
 # Add repository to sources
-echo "📦 Adding repository to sources..."
+echo "�� Adding repository to sources..."
 echo "deb [signed-by=$KEYRING_PATH] $REPO_URL stable main" | sudo tee /etc/apt/sources.list.d/libr.list
 
 # Update package list
@@ -44,6 +47,9 @@ echo "✅ Libr repository added successfully!"
 echo ""
 echo "📥 Install Libr with:"
 echo "   sudo apt install libr"
+echo ""
+echo "🔍 View available packages:"
+echo "   apt list libr"
 echo ""
 echo "🗑️  To remove this repository:"
 echo "   sudo rm /etc/apt/sources.list.d/libr.list"
