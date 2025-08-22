@@ -72,7 +72,7 @@ sudo apt update
 
 - 🐛 **Issues**: [GitHub Issues](https://github.com/libr-forum/Libr/issues)
 - 📧 **Contact**: lakshyajainrj19@gmail.com
-- 🌐 **Website**: [Libr Project](https://github.com/libr-forum/Libr)
+- 🌐 **Website**: [Libr Project](https://libr-ashen.vercel.app/)
 
 ---
 
