@@ -1,0 +1,20 @@
+Package: libr
+Priority: optional
+Section: net
+Installed-Size: 34325
+Maintainer: Lakshya Jain <lakshyajainrj19@gmail.com>
+Architecture: amd64
+Version: 0:1.0.0~beta-1
+Depends: ca-certificates, libc6
+Recommends: curl, wget
+Filename: pool/main/libr/libr/libr_1.0.0~beta_amd64.deb
+Size: 12668686
+MD5sum: bacf44321abbebd5a35bc5774cb69f89
+SHA1: 8c0d105a36b1c397698c956a7f38f7e5a048ff8f
+SHA256: a36412b602290a23d5c4e6badcc0aadc0d24f5312103583bf5384bd8644ba033
+SHA512: c707f7831e5d75a293eb099d00d81ba749616eb0ce1e06e443be7ce8e6a1c8e9ef5242b1c2f5243fcee2496ff99b5717e6826919b612bfac7ee78af0e7788426
+Description: libr - A Moderated, Censorship-Resilient Social Network Framework.
+Bugs: https://github.com/libr-forum/Libr/issues
+Homepage: https://github.com/libr-forum/Libr
+License: Apache-2.0
+
